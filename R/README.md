@@ -1,4 +1,4 @@
-# Estadística II_2022-1_Grupo H1 - UIS
+# Fundamentos del uso de R
 
 
 ## 1. Elementos básicos_R 
