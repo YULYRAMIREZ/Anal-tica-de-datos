@@ -9,7 +9,7 @@ En este script encontrará algunos elementos básicos que se manejan en R
 
 En este script encontrará cómo estudiar R con el paquete swirl
 
-## 3. Intervalos de confianza
+## 3. Importar y explorar datos
 
-En este script encontrará una simulación relacionada con intervalos de confianza para estimar la media poblacional.
+En este script puede explorar funcionalidades de R a partir de la exploración de una Base de datos
 
